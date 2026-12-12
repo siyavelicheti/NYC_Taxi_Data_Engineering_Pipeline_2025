@@ -1,0 +1,2 @@
+{"vendorid":"2","lpep_pickup_datetime":"2025-01-03T08:15:00","lpep_dropoff_datetime":"2025-01-03T08:27:00","pulocationid":"74","dolocationid":"41","passenger_count":"1","trip_distance":"1.8","fare_amount":"12.5","tip_amount":"2.0","total_amount":"16.3","payment_type":"1"}
+{"vendorid":"1","lpep_pickup_datetime":"2025-01-03T09:10:00","lpep_dropoff_datetime":"2025-01-03T09:32:00","pulocationid":"42","dolocationid":"116","passenger_count":"2","trip_distance":"3.4","fare_amount":"18.0","tip_amount":"3.5","total_amount":"24.8","payment_type":"1"}

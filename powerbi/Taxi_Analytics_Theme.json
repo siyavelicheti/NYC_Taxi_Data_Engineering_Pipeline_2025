@@ -1,0 +1,14 @@
+{
+  "name": "NYC Taxi Analytics \u2014 Clean Azure",
+  "dataColors": [
+    "#12304A",
+    "#00A6A6",
+    "#F2B134",
+    "#6B7C93",
+    "#E76F51",
+    "#7A9E9F"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#12304A",
+  "tableAccent": "#00A6A6"
+}

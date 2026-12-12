@@ -1,0 +1,13 @@
+Total Trips = SUM('monthly_summary'[trip_count])
+
+Total Revenue = SUM('monthly_summary'[total_revenue])
+
+Average Trip Distance = AVERAGE('monthly_summary'[avg_distance])
+
+Average Trip Duration (Minutes) =
+AVERAGE('monthly_summary'[avg_trip_duration_minutes])
+
+Revenue per Trip = DIVIDE([Total Revenue], [Total Trips])
+
+Month Label =
+FORMAT(DATE('monthly_summary'[pickup_year], 'monthly_summary'[pickup_month], 1), "MMM yyyy")

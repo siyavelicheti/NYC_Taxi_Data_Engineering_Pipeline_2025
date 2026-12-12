@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/bronze/
+data/silver/
+data/gold/
+*.parquet
+*.delta

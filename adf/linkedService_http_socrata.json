@@ -1,0 +1,11 @@
+{
+  "name": "LS_HTTP_NYC_Socrata",
+  "properties": {
+    "type": "HttpServer",
+    "typeProperties": {
+      "url": "https://data.cityofnewyork.us",
+      "enableServerCertificateValidation": true,
+      "authenticationType": "Anonymous"
+    }
+  }
+}

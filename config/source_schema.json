@@ -1,0 +1,29 @@
+{
+  "dataset_id": "nkud-f3se",
+  "pickup_field": "lpep_pickup_datetime",
+  "dropoff_field": "lpep_dropoff_datetime",
+  "fields": {
+    "vendorid": "string",
+    "lpep_pickup_datetime": "timestamp",
+    "lpep_dropoff_datetime": "timestamp",
+    "store_and_fwd_flag": "string",
+    "ratecodeid": "string",
+    "pulocationid": "integer",
+    "dolocationid": "integer",
+    "passenger_count": "double",
+    "trip_distance": "double",
+    "fare_amount": "double",
+    "extra": "double",
+    "mta_tax": "double",
+    "tip_amount": "double",
+    "tolls_amount": "double",
+    "ehail_fee": "string",
+    "improvement_surcharge": "double",
+    "total_amount": "double",
+    "payment_type": "string",
+    "trip_type": "string",
+    "congestion_surcharge": "double",
+    "cbd_congestion_fee": "double",
+    "request_source": "string"
+  }
+}
